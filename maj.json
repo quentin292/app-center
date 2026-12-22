@@ -1,6 +1,6 @@
 {
-  "version": "1.1.0",
-  "url": "https://raw.githubusercontent.com/quentin292/app-center/main/installateurs/App-Center-1.1.0-setup.exe",
-  "sha256": "3f223a0bc587acdaa56064be1a387157d8d0a4e05c7bcc240a45287593dc66ec",
-  "notes": "Plug-ins FL Studio et vérification des mises à jour à l'ouverture."
+  "version": "1.2.0",
+  "url": "https://raw.githubusercontent.com/quentin292/app-center/main/installateurs/App-Center-1.2.0-setup.exe",
+  "sha256": "d41c98d12917c92ca14acf2079deea40970420b0532ebf816d92699fdde9082b",
+  "notes": "Guide pour ajouter une application, trois affichages, palettes de couleurs modifiables et fenêtre qui garde sa taille."
 }
